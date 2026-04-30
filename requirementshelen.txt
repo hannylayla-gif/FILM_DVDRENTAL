@@ -1,0 +1,8 @@
+matplotlib==3.10.8
+pandas==3.0.2
+plotly==6.7.0
+seaborn==0.13.2
+SQLAlchemy==2.0.49
+streamlit==1.56.0
+thefuzz==0.22.1
+psycopg2-binary>=2.9.11
